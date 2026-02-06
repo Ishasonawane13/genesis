@@ -1,0 +1,57 @@
+# ========================
+# Python / Backend
+# ========================
+backend/.env
+backend/venv/
+backend/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+scripts/.env
+
+# ML Model files (regenerate with train_model.py)
+backend/factory_model.json
+backend/factory_item_map.json
+
+# ========================
+# Node.js / Frontend
+# ========================
+frontend/node_modules/
+frontend/.next/
+frontend/.git/
+
+# ========================
+# IDE / Editor
+# ========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ========================
+# OS Files
+# ========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ========================
+# Logs
+# ========================
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ========================
+# Environment Variables
+# ========================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
